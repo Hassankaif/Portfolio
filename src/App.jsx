@@ -10,6 +10,7 @@ import Projects from './components/Projects';
 import Footer from './components/Footer';
 import ProjectPage from './components/ProjectCard'; // project page
 import Internships from './components/InternCard';
+import PublicationCard from './components/Publications';
 
 function App() {
   return (
@@ -26,6 +27,7 @@ function App() {
               <AboutMe />
               <Academics />
               <Internships />
+               <PublicationCard  />
               <Skills />
               <Projects />
               <Footer />

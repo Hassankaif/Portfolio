@@ -307,6 +307,30 @@ export const Projectdata=[
           skills: ["Python", "Data Analysis", "Machine Learning"],
         },
       ]
+      export default internships;
+       
+
+export const publications = [
+  {
+    id: 1,
+    Publisher: "IEEE",
+    Conference: "2025 International Conference on Next Generation Computing Systems (ICNGCS)",
+    Conference_Location: "P.S.G. Institute of Technology and Applied Research, Coimbatore, India",
+    DOI: "10.1109/ICNGCS64900.2025.11182860",
+    Link: "https://ieeexplore.ieee.org/document/11182860",
+    image: "/ieee.png",
+    paper_name: "AI-Powered Disease Detection and Remedy Recommendation System for the Colocasia Plant",
+    Description:
+      "Developed an AI-Powered Disease Detection and Remedy Recommendation System for Colocasia plants, leveraging EfficientNetB3, MobileNetV2, and ConvNeXt for high-accuracy image classification of Leaf Blight and Mosaic Virus. This innovation includes a Transformer-based NLP module (BART and FLAN-T5) to generate clear, actionable, and user-friendly recommendations, significantly advancing precision agriculture and reducing crop loss.",
+    Date_of_Conference: "21 August 2025",
+    Date_Added_to_IEEE_Xplore: "08 October 2025",
+    certificate: "/icngcs2.jpg",
+    Keywords: ["AI", "Precision Agriculture", "Recommendation System", "Deep Learning Techniques", "Colocasia Plant"],
+  },
+]
+
+
       
-      export default internships
-      
+
+
+
